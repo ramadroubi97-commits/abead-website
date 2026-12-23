@@ -1,15 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700&family=Noto+Naskh+Arabic:wght@600;700&display=swap');
 @import 'tailwindcss';
 
 @theme {
   --font-sans: 'IBM Plex Sans Arabic', Tahoma, sans-serif;
   --font-latin: 'Manrope', sans-serif;
+  --font-display: 'Noto Naskh Arabic', 'IBM Plex Sans Arabic', Tahoma, serif;
   --color-cream: #faf8f3;
   --color-linen: #f2ede4;
   --color-sand: #e9dfd0;
   --color-ink: #261e18;
   --color-muted: #66574b;
-  --color-copper: #85532e;
+  --color-copper: #81512f;
   --color-gold: #dfb987;
   --color-bark: #3b2e25;
   --color-night: #211a16;
