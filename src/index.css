@@ -1,20 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap');
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Cairo', Tahoma, sans-serif;
-  --color-cream: #faf7f1;
-  --color-linen: #f4eee4;
-  --color-sand: #ebe3d5;
-  --color-ink: #2e2418;
-  --color-muted: #6b5b4c;
-  --color-copper: #92572d;
-  --color-bark: #4a3b2d;
-  --color-night: #3e3024;
+  --font-sans: 'IBM Plex Sans Arabic', Tahoma, sans-serif;
+  --font-latin: 'Manrope', sans-serif;
+  --color-cream: #faf8f3;
+  --color-linen: #f2ede4;
+  --color-sand: #e9dfd0;
+  --color-ink: #261e18;
+  --color-muted: #66574b;
+  --color-copper: #85532e;
+  --color-gold: #dfb987;
+  --color-bark: #3b2e25;
+  --color-night: #211a16;
 }
 
 @layer base {
   html {
+    scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
