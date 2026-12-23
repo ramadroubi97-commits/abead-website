@@ -86,13 +86,19 @@ function Photo({ name, alt, className = '', eager = false }: { name: string; alt
     : <img src={`/images/${name}.webp`} alt={alt} className={sizing} loading={eager ? 'eager' : 'lazy'} onError={() => setFailed(true)} />
 }
 
-function Brand() {
+function Brand({ full = false }: { full?: boolean }) {
   const [failed, setFailed] = useState(false)
   return <a href="#home" aria-label="أبعاد — الرئيسية" className="inline-flex min-h-11 w-fit items-center gap-3 text-cream">
-    <span className="relative grid size-11 shrink-0 place-items-center overflow-hidden rounded-full bg-[#faf7f1] text-copper">
-      {failed ? <Icon kind="spark" className="size-6" /> : <img src="/images/mark.webp" alt="" width="43" height="123" onError={() => setFailed(true)} className="absolute start-1/2 top-[5px] w-[15px] translate-x-1/2 mix-blend-multiply" />}
-    </span>
-    <span className="flex flex-col leading-none"><span className="text-[25px] font-bold">أبعاد</span><span lang="en" className="mt-1 font-latin text-xs font-semibold tracking-[0.21em] text-gold">ABEAD</span></span>
+    {full && !failed ? (
+      <img src="/images/abead-lockup.webp" alt="" width="192" height="468" loading="lazy" onError={() => setFailed(true)} className="h-auto w-12 rounded-md bg-sand sm:w-14" />
+    ) : (
+      <>
+        <span className="grid size-11 shrink-0 place-items-center overflow-hidden rounded-full bg-sand text-copper">
+          {failed ? <Icon kind="spark" className="size-6" /> : <img src="/images/abead-symbol.webp" alt="" width="176" height="176" onError={() => setFailed(true)} className="size-full" />}
+        </span>
+        <span className="flex flex-col leading-none"><span className="text-[25px] font-bold">أبعاد</span><span lang="en" className="mt-1 font-latin text-xs font-semibold tracking-[0.21em] text-gold">ABEAD</span></span>
+      </>
+    )}
   </a>
 }
 
@@ -256,7 +262,7 @@ export default function App() {
 
       <footer className="bg-night text-cream">
         <div className={`${wrap} flex flex-wrap items-center justify-between gap-3 border-t border-white/15 py-5`}>
-          <Brand />
+          <Brand full />
           <p className="text-sm text-[#e2d6ca]">© {new Date().getFullYear()} أبعاد. جميع الحقوق محفوظة.</p>
         </div>
       </footer>
