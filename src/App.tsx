@@ -33,9 +33,9 @@ const phone = '+963 954 887 491'
 const email = 'abeadeledareya1@gmail.com'
 const whatsapp = (message = '') => `https://wa.me/963954887491${message ? `?text=${encodeURIComponent(message)}` : ''}`
 const socials = [
-  { icon: 'whatsapp', title: 'قناة الواتساب', text: 'اطلب رابط القناة', href: whatsapp('مرحبًا، أود الحصول على رابط قناة أبعاد على واتساب.') },
-  { icon: 'whatsapp', title: 'مجموعة الواتساب', text: 'اطلب رابط المجموعة', href: whatsapp('مرحبًا، أود الحصول على رابط مجموعة أبعاد على واتساب.') },
-  { icon: 'facebook', title: 'فيسبوك', text: 'ابحث عن صفحة أبعاد', href: 'https://www.facebook.com/search/pages/?q=%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA' },
+  { icon: 'whatsapp', title: 'قناة الواتساب', text: ' رابط القناة', href: 'https://whatsapp.com/channel/0029VbDER3yFXUuYx2gAs821' },
+  { icon: 'whatsapp', title: 'مجموعة الواتساب', text: 'رابط المجموعة', href:'https://chat.whatsapp.com/Lg4zryoHusPDXCRSjjieZb?s=cl&p=a&mlu=4&ilr=4&iam=2' },
+  { icon: 'facebook', title: 'فيسبوك', text: 'صفحة أبعاد', href: 'https://www.facebook.com/share/17nmjanByB/' },
   { icon: 'instagram', title: 'إنستغرام', text: '@abead_ab', href: 'https://www.instagram.com/abead_ab/' },
 ] as const
 

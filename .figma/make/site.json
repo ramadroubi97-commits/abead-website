@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Create and customize visual designs for social media, presentations, marketing materials, and more with easy-to-use tools for individuals and teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
