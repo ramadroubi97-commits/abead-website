@@ -1,9 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Cairo', Tahoma, sans-serif;
+  --color-cream: #faf7f1;
+  --color-linen: #f4eee4;
+  --color-sand: #ebe3d5;
+  --color-ink: #2e2418;
+  --color-muted: #6b5b4c;
+  --color-copper: #92572d;
+  --color-bark: #4a3b2d;
+  --color-night: #3e3024;
+}
 
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-cream font-sans text-ink;
   }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
