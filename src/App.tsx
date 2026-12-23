@@ -90,11 +90,11 @@ function Brand({ full = false, light = false }: { full?: boolean; light?: boolea
   const [failed, setFailed] = useState(false)
   return <a href="#home" aria-label="أبعاد — الرئيسية" className={`inline-flex min-h-11 w-fit items-center gap-3 ${light ? 'text-ink' : 'text-cream'}`}>
     {full && !failed ? (
-      <img src="/images/abead-lockup.webp" alt="" width="192" height="468" loading="lazy" onError={() => setFailed(true)} className="h-auto w-12 rounded-md bg-sand sm:w-14" />
+      <img src="/images/abead-lockup.webp" alt="" width="152" height="434" loading="lazy" onError={() => setFailed(true)} className="h-24 w-auto" />
     ) : (
       <>
-        <span className="grid size-11 shrink-0 place-items-center overflow-hidden rounded-full bg-sand text-copper">
-          {failed ? <Icon kind="spark" className="size-6" /> : <img src="/images/abead-symbol.webp" alt="" width="176" height="176" onError={() => setFailed(true)} className="size-full" />}
+        <span className="grid h-11 w-7 shrink-0 place-items-center text-copper">
+          {failed ? <Icon kind="spark" className="size-6" /> : <img src="/images/abead-symbol.webp" alt="" width="162" height="340" onError={() => setFailed(true)} className="h-11 w-auto" />}
         </span>
         <span className="flex flex-col leading-none"><span className="text-[25px] font-bold">أبعاد</span><span lang="en" className={`mt-1 font-latin text-xs font-semibold tracking-[0.21em] ${light ? 'text-copper' : 'text-gold'}`}>ABEAD</span></span>
       </>
