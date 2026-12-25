@@ -102,9 +102,12 @@ function Brand({ full = false, light = false }: { full?: boolean; light?: boolea
   </a>
 }
 
+const consultationForm = 'https://docs.google.com/forms/d/e/1FAIpQLSd2dDTDxiiQG4N4iLtqgBiJ0_vB1xNaE7MGzHK7cBGgS-QBkw/viewform?usp=publish-editor'
+
 function ConsultationLink({ compact = false, dark = false }: { compact?: boolean; dark?: boolean }) {
-  return <a className={`inline-flex min-h-11 w-fit items-center justify-center gap-2.5 rounded-[4px] text-center font-semibold transition-colors ${compact ? 'border border-[#bdab98] px-3 py-2 text-sm text-ink hover:bg-linen sm:px-4' : dark ? 'bg-gold px-5 py-3.5 text-base text-night hover:bg-[#ebcca5]' : 'bg-bark px-5 py-3.5 text-base text-cream hover:bg-copper'}`} href={whatsapp('مرحبًا، أود حجز استشارة مجانية مع أبعاد.')} target="_blank" rel="noopener noreferrer">
-    <Icon kind="whatsapp" className="size-5 shrink-0" />
+  const href = compact ? whatsapp('مرحبًا، أود حجز استشارة مجانية مع أبعاد.') : consultationForm
+  return <a className={`inline-flex min-h-11 w-fit items-center justify-center gap-2.5 rounded-[4px] text-center font-semibold transition-colors ${compact ? 'border border-[#bdab98] px-3 py-2 text-sm text-ink hover:bg-linen sm:px-4' : dark ? 'bg-gold px-5 py-3.5 text-base text-night hover:bg-[#ebcca5]' : 'bg-bark px-5 py-3.5 text-base text-cream hover:bg-copper'}`} href={href} target="_blank" rel="noopener noreferrer">
+    <Icon kind={compact ? 'whatsapp' : 'diagonal'} className="size-5 shrink-0" />
     {compact ? 'استشارة مجانية' : 'احجز استشارة مجانية'}
   </a>
 }
@@ -258,7 +261,7 @@ export default function App() {
       <footer className="bg-night text-cream">
         <div className={`${wrap} flex flex-wrap items-center justify-between gap-3 border-t border-white/15 py-5`}>
           <Brand full />
-          <p className="text-sm text-[#e2d6ca]">© {new Date().getFullYear()} أبعاد. جميع الحقوق محفوظة.</p>
+          <p className="text-sm text-[#e2d6ca]">© {new Date().getFullYear()} أبعاد. جميع الحقوق محفوظة</p>
         </div>
       </footer>
     </>
